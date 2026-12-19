@@ -35,21 +35,19 @@
 
 ```mermaid
 flowchart LR
-    A["Starting creds<br/>kyoma:FutureGadget17"] --> B["nxc smb on all 3 hosts"]
-    B --> C["BloodHound: svc_backup, nae, moeka, braun"]
-    C --> D["Kerberoast svc_backup → ibm.2000"]
-    D --> E["svc_backup → FILE MANAGEMENT group (LDAP)"]
-    E --> F["DEV share → ChipmunKid314 → nae valid SMB/WINRM"]
-    F --> G["Moeka PTH → WinRM/SMB on MSGSRV01 \"Pwn3d!\"]
-    G --> H["Moeka Desktop → reminders.xls → SoTextMeMaybe2026!"]
-    H --> I["Helpdesk Chat (Output Messenger UI, moeka creds) → Braun: ILov3CRTBr4unTube!"]
-    I --> J["braun:ILov3CRTBr4unTube! → SMB/LDAP valid DC01/FILESRV01/MSGSRV01"]
-    J --> K["DCSync via impacket-dacledit → all domain NTLM hashes"]
-    K --> L["PTH Administrator → WinRM on DC01 \"Pwn3d!\"]
-    L --> M["DC01 Desktop → root.txt → cc49b632f5deb30dca58eac332f73dc2"]
+    A(["Starting creds<br/>kyoma:FutureGadget17"]) --> B(["nxc smb on all 3 hosts"])
+    B --> C(["BloodHound: svc_backup, nae, moeka, braun"])
+    C --> D(["Kerberoast svc_backup<br/>→ ibm.2000"])
+    D --> E(["svc_backup → FILE MANAGEMENT group (LDAP)"])
+    E --> F(["DEV share → ChipmunKid314 → nae valid SMB/WINRM"])
+    F --> G(["Moeka PTH → WinRM/SMB on MSGSRV01<br/>"Pwn3d!""])
+    G --> H(["Moeka Desktop → reminders.xls → SoTextMeMaybe2026!"])
+    H --> I(["Helpdesk Chat (Output Messenger UI, moeka creds) → Braun: ILov3CRTBr4unTube!"])
+    I --> J(["braun:ILov3CRTBr4unTube! → SMB/LDAP valid DC01/FILESRV01/MSGSRV01"])
+    J --> K(["DCSync via impacket-dacledit → all domain NTLM hashes"])
+    K --> L(["PTH Administrator → WinRM on DC01<br/>"Pwn3d!""])
+    L --> M(["DC01 Desktop → root.txt → cc49b632f5deb30dca58eac332f73dc2"])
 ```
-
-```text
 No initial creds beyond kyoma:FutureGadget17
   ──▶ nxc smb kyoma valid on DC01/FILESRV01/MSGSRV01
   ──▶ BloodHound: 9 users, 53 groups, svc_backup SPN LegacyBackup/sern.local
