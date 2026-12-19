@@ -1,0 +1,10 @@
+directory_create_or_exist: mkdir failed on directory /run/samba: Permission denied
+directory_create_or_exist: mkdir failed on directory /run/samba: Permission denied
+directory_create_or_exist: mkdir failed on directory /run/samba: Permission denied
+  .                                   D        0  Sat Dec 19 21:08:14 2026
+  ..                                DHS        0  Sat Dec 19 21:08:03 2026
+  Applicant Drug and Alcohol Test Consent Form.docx      A    11593  Thu Oct  8 20:14:54 2026
+  IC-Recruiting-Plan.xlsx             A    14567  Thu Oct  8 20:23:58 2026
+  Nondisclosure Agreement.docx        A    14843  Thu Oct  8 20:17:02 2026
+
+		9534719 blocks of size 4096. 4659032 blocks available

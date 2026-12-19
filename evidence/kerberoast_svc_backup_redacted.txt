@@ -1,0 +1,4 @@
+Kerberoast TGS request for svc_backup (SPN LegacyBackup/sern.local)
+Hash mode: 13100 (Kerberos 5, etype 23, TGS-REP)
+Raw TGS-REP hash redacted for public release:
+$krb5tgs$23$*svc_backup$SERN.LOCAL$sern.local/svc_backup*$<REDACTED_TGS_HASH>

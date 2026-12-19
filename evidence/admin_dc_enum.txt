@@ -1,0 +1,41 @@
+WINRM                    10.1.166.161    5985   DC01             [*] Windows Server 2022 Build 20348 (name:DC01) (domain:sern.local) 
+WINRM                    10.1.166.161    5985   DC01             [+] sern.local\Administrator:<REDACTED_NT_HASH> (Pwn3d!)
+WINRM                    10.1.166.161    5985   DC01             [+] Executed command (shell type: powershell)
+WINRM                    10.1.166.161    5985   DC01             sern\administrator
+WINRM                    10.1.166.161    5985   DC01             DC01
+WINRM                    10.1.166.161    5985   DC01             
+WINRM                    10.1.166.161    5985   DC01             Name                                                                                         Length
+WINRM                    10.1.166.161    5985   DC01             ----                                                                                         ------
+WINRM                    10.1.166.161    5985   DC01             desktop.ini                                                                                     282
+WINRM                    10.1.166.161    5985   DC01             root.txt                                                                                         32
+WINRM                    10.1.166.161    5985   DC01             3D Objects
+WINRM                    10.1.166.161    5985   DC01             AppData
+WINRM                    10.1.166.161    5985   DC01             Application Data
+WINRM                    10.1.166.161    5985   DC01             Contacts
+WINRM                    10.1.166.161    5985   DC01             Cookies
+WINRM                    10.1.166.161    5985   DC01             Desktop
+WINRM                    10.1.166.161    5985   DC01             Documents
+WINRM                    10.1.166.161    5985   DC01             Downloads
+WINRM                    10.1.166.161    5985   DC01             Favorites
+WINRM                    10.1.166.161    5985   DC01             Links
+WINRM                    10.1.166.161    5985   DC01             Local Settings
+WINRM                    10.1.166.161    5985   DC01             Music
+WINRM                    10.1.166.161    5985   DC01             My Documents
+WINRM                    10.1.166.161    5985   DC01             NetHood
+WINRM                    10.1.166.161    5985   DC01             Pictures
+WINRM                    10.1.166.161    5985   DC01             PrintHood
+WINRM                    10.1.166.161    5985   DC01             Recent
+WINRM                    10.1.166.161    5985   DC01             Saved Games
+WINRM                    10.1.166.161    5985   DC01             Searches
+WINRM                    10.1.166.161    5985   DC01             SendTo
+WINRM                    10.1.166.161    5985   DC01             Start Menu
+WINRM                    10.1.166.161    5985   DC01             Templates
+WINRM                    10.1.166.161    5985   DC01             Videos
+WINRM                    10.1.166.161    5985   DC01             NTUSER.DAT
+WINRM                    10.1.166.161    5985   DC01             ntuser.dat.LOG1
+WINRM                    10.1.166.161    5985   DC01             ntuser.dat.LOG2
+WINRM                    10.1.166.161    5985   DC01             NTUSER.DAT{c76cbcdb-afc9-11eb-8234-000d3aa6d50e}.TM.blf
+WINRM                    10.1.166.161    5985   DC01             NTUSER.DAT{c76cbcdb-afc9-11eb-8234-000d3aa6d50e}.TMContainer00000000000000000001.regtrans-ms
+WINRM                    10.1.166.161    5985   DC01             NTUSER.DAT{c76cbcdb-afc9-11eb-8234-000d3aa6d50e}.TMContainer00000000000000000002.regtrans-ms
+WINRM                    10.1.166.161    5985   DC01             ntuser.ini
+WINRM                    10.1.166.161    5985   DC01             

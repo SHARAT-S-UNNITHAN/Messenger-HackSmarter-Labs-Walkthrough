@@ -1,0 +1,7 @@
+SMB                      10.1.31.172     445    FILESRV01        [*] Windows Server 2022 Build 20348 x64 (name:FILESRV01) (domain:sern.local) (signing:True) (SMBv1:None)
+SMB                      10.1.166.161    445    DC01             [*] Windows Server 2022 Build 20348 x64 (name:DC01) (domain:sern.local) (signing:True) (SMBv1:None) (Null Auth:True)
+SMB                      10.1.31.172     445    FILESRV01        [+] sern.local\kyoma:FutureGadget17 
+SMB                      10.1.6.3        445    MSGSRV01         [*] Windows Server 2022 Build 20348 (name:MSGSRV01) (domain:sern.local) (signing:True) (SMBv1:None)
+SMB                      10.1.166.161    445    DC01             [+] sern.local\kyoma:FutureGadget17 
+SMB                      10.1.6.3        445    MSGSRV01         [+] sern.local\kyoma:FutureGadget17 
+Running nxc against 3 targets ━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━ 100% 0:00:00

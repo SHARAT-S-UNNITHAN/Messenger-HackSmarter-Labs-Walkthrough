@@ -1,0 +1,7 @@
+WINRM                    10.1.6.3        5985   MSGSRV01         [*] Windows Server 2022 Build 20348 (name:MSGSRV01) (domain:sern.local) 
+WINRM                    10.1.166.161    5985   DC01             [*] Windows Server 2022 Build 20348 (name:DC01) (domain:sern.local) 
+WINRM                    10.1.31.172     5985   FILESRV01        [*] Windows Server 2022 Build 20348 (name:FILESRV01) (domain:sern.local) 
+WINRM                    10.1.6.3        5985   MSGSRV01         [-] sern.local\nae:ChipmunKid314
+WINRM                    10.1.166.161    5985   DC01             [-] sern.local\nae:ChipmunKid314
+WINRM                    10.1.31.172     5985   FILESRV01        [+] sern.local\nae:ChipmunKid314 (Pwn3d!)
+Running nxc against 3 targets ━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━ 100% 0:00:00

@@ -1,0 +1,57 @@
+=== process paths 3856 2248 1488 ===
+WINRM                    10.1.6.3        5985   MSGSRV01         [*] Windows Server 2022 Build 20348 (name:MSGSRV01) (domain:sern.local) 
+WINRM                    10.1.6.3        5985   MSGSRV01         [+] sern.local\moeka:<REDACTED_NT_HASH> (Pwn3d!)
+WINRM                    10.1.6.3        5985   MSGSRV01         [-] Execute command failed, current user: 'sern.local\moeka' has no 'Invoke' rights to execute command (shell type: cmd)
+WINRM                    10.1.6.3        5985   MSGSRV01         [+] Executed command (shell type: powershell)
+WINRM                    10.1.6.3        5985   MSGSRV01         
+WINRM                    10.1.6.3        5985   MSGSRV01         
+WINRM                    10.1.6.3        5985   MSGSRV01         Id          : 1488
+WINRM                    10.1.6.3        5985   MSGSRV01         ProcessName : omiospush
+WINRM                    10.1.6.3        5985   MSGSRV01         Path        :
+WINRM                    10.1.6.3        5985   MSGSRV01         
+WINRM                    10.1.6.3        5985   MSGSRV01         Id          : 3856
+WINRM                    10.1.6.3        5985   MSGSRV01         ProcessName : OMServerService
+WINRM                    10.1.6.3        5985   MSGSRV01         Path        :
+WINRM                    10.1.6.3        5985   MSGSRV01         
+WINRM                    10.1.6.3        5985   MSGSRV01         Id          : 2248
+WINRM                    10.1.6.3        5985   MSGSRV01         ProcessName : tt5prosvc
+WINRM                    10.1.6.3        5985   MSGSRV01         Path        :
+WINRM                    10.1.6.3        5985   MSGSRV01         
+WINRM                    10.1.6.3        5985   MSGSRV01         
+=== Output Messenger paths ===
+WINRM                    10.1.6.3        5985   MSGSRV01         [*] Windows Server 2022 Build 20348 (name:MSGSRV01) (domain:sern.local) 
+WINRM                    10.1.6.3        5985   MSGSRV01         [+] sern.local\moeka:<REDACTED_NT_HASH> (Pwn3d!)
+WINRM                    10.1.6.3        5985   MSGSRV01         [-] Execute command failed, current user: 'sern.local\moeka' has no 'Invoke' rights to execute command (shell type: cmd)
+WINRM                    10.1.6.3        5985   MSGSRV01         [+] Executed command (shell type: powershell)
+WINRM                    10.1.6.3        5985   MSGSRV01         
+WINRM                    10.1.6.3        5985   MSGSRV01         FullName
+WINRM                    10.1.6.3        5985   MSGSRV01         --------
+WINRM                    10.1.6.3        5985   MSGSRV01         C:\Program Files\Output Messenger Server
+WINRM                    10.1.6.3        5985   MSGSRV01         
+WINRM                    10.1.6.3        5985   MSGSRV01         [*] Windows Server 2022 Build 20348 (name:MSGSRV01) (domain:sern.local) 
+WINRM                    10.1.6.3        5985   MSGSRV01         [+] sern.local\moeka:<REDACTED_NT_HASH> (Pwn3d!)
+WINRM                    10.1.6.3        5985   MSGSRV01         [-] Execute command failed, current user: 'sern.local\moeka' has no 'Invoke' rights to execute command (shell type: cmd)
+WINRM                    10.1.6.3        5985   MSGSRV01         [+] Executed command (shell type: powershell)
+WINRM                    10.1.6.3        5985   MSGSRV01         
+WINRM                    10.1.6.3        5985   MSGSRV01         Name
+WINRM                    10.1.6.3        5985   MSGSRV01         ----
+WINRM                    10.1.6.3        5985   MSGSRV01         Common Files
+WINRM                    10.1.6.3        5985   MSGSRV01         Internet Explorer
+WINRM                    10.1.6.3        5985   MSGSRV01         Microsoft
+WINRM                    10.1.6.3        5985   MSGSRV01         Microsoft.NET
+WINRM                    10.1.6.3        5985   MSGSRV01         Windows Defender
+WINRM                    10.1.6.3        5985   MSGSRV01         Windows Mail
+WINRM                    10.1.6.3        5985   MSGSRV01         Windows Media Player
+WINRM                    10.1.6.3        5985   MSGSRV01         Windows NT
+WINRM                    10.1.6.3        5985   MSGSRV01         Windows Photo Viewer
+WINRM                    10.1.6.3        5985   MSGSRV01         WindowsPowerShell
+WINRM                    10.1.6.3        5985   MSGSRV01         
+=== shares as moeka ===
+SMB                      10.1.6.3        445    MSGSRV01         [*] Windows Server 2022 Build 20348 (name:MSGSRV01) (domain:sern.local) (signing:True) (SMBv1:None)
+SMB                      10.1.6.3        445    MSGSRV01         [+] sern.local\moeka:<REDACTED_NT_HASH> 
+SMB                      10.1.6.3        445    MSGSRV01         [*] Enumerated shares
+SMB                      10.1.6.3        445    MSGSRV01         Share           Permissions     Remark
+SMB                      10.1.6.3        445    MSGSRV01         -----           -----------     ------
+SMB                      10.1.6.3        445    MSGSRV01         ADMIN$                          Remote Admin
+SMB                      10.1.6.3        445    MSGSRV01         C$                              Default share
+SMB                      10.1.6.3        445    MSGSRV01         IPC$            READ            Remote IPC

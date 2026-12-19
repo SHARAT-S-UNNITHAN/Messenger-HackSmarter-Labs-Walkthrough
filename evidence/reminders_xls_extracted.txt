@@ -1,0 +1,6 @@
+Excel workbook: reminders.xls (downloaded from C:\Users\moeka\Desktop\reminders.xls on MSGSRV01)
+Sheet: Sheet1
+
+Headers: My Credentials | (password) | (purpose)
+Row 1: moeka          | SoTextMeMaybe2026! | computer and chat
+Row 2: roundertexter  | Password123!Oops  | gaming account

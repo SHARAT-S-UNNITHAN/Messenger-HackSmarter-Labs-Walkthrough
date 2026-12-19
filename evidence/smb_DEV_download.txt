@@ -1,0 +1,6 @@
+directory_create_or_exist: mkdir failed on directory /run/samba: Permission denied
+directory_create_or_exist: mkdir failed on directory /run/samba: Permission denied
+directory_create_or_exist: mkdir failed on directory /run/samba: Permission denied
+getting file \ipython_notebook_config.py of size 834 as ipython_notebook_config.py (0.8 KiloBytes/sec) (average 0.8 KiloBytes/sec)
+getting file \Modeling and Simulation in Python.pdf of size 1614299 as Modeling and Simulation in Python.pdf (558.2 KiloBytes/sec) (average 407.5 KiloBytes/sec)
+getting file \eigenstates.ipynb of size 196415 as eigenstates.ipynb (178.8 KiloBytes/sec) (average 357.8 KiloBytes/sec)

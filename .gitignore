@@ -1,0 +1,29 @@
+# Private/local-only artifacts — never push to public repo
+Messenger-private/
+
+# Raw hashes and credential dumps (kept only in private area)
+*.hash
+*_raw.txt
+secretsdump*
+dacledit-*.bak
+
+# SAM/SYSTEM saves on local disk
+SAM.save
+SYSTEM.save
+
+# Password/credential files
+*.txt containing *:*, *hash*, *NT*, *LM*
+
+# Browser cookies and sessions
+cookies.txt
+
+# Chromium/Kerberos ticket caches
+*.ccache
+*.kirbi
+
+# Environment / session dumps
+.env
+
+# OS-specific
+.DS_Store
+Thumbs.db

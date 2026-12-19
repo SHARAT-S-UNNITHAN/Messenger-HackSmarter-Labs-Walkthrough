@@ -1,0 +1,19 @@
+=== 10.1.166.161 ===
+=== 10.1.31.172 ===
+Nmap scan report for 10.1.31.172
+Host is up (0.24s latency).
+Not shown: 14 filtered tcp ports (no-response)
+Some closed ports may be reported as filtered due to --defeat-rst-ratelimit
+135/tcp  open  msrpc
+445/tcp  open  microsoft-ds
+3389/tcp open  ms-wbt-server
+5985/tcp open  wsman
+=== 10.1.6.3 ===
+Nmap scan report for 10.1.6.3
+Host is up (0.24s latency).
+Not shown: 14 filtered tcp ports (no-response)
+Some closed ports may be reported as filtered due to --defeat-rst-ratelimit
+139/tcp  open  netbios-ssn
+445/tcp  open  microsoft-ds
+3389/tcp open  ms-wbt-server
+5985/tcp open  wsman

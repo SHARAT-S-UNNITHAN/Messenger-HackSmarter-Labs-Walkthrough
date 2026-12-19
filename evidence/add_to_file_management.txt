@@ -1,0 +1,4 @@
+bound as SVC_BACKUP
+before: []
+modify add ok: True result: {'result': 0, 'description': 'success', 'dn': '', 'message': '', 'referrals': None, 'type': 'modifyResponse'}
+after: ['CN=svc_backup,CN=Users,DC=sern,DC=local']

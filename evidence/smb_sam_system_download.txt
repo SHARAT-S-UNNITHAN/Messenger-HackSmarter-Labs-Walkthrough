@@ -1,0 +1,5 @@
+directory_create_or_exist: mkdir failed on directory /run/samba: Permission denied
+directory_create_or_exist: mkdir failed on directory /run/samba: Permission denied
+directory_create_or_exist: mkdir failed on directory /run/samba: Permission denied
+getting file \Users\svc_backup\SAM.save of size 45056 as SAM.save (29.5 KiloBytes/sec) (average 29.5 KiloBytes/sec)
+parallel_read returned NT_STATUS_IO_TIMEOUT

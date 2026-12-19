@@ -1,0 +1,5 @@
+WINRM                    10.1.6.3        5985   MSGSRV01         [*] Windows Server 2022 Build 20348 (name:MSGSRV01) (domain:sern.local) 
+WINRM                    10.1.6.3        5985   MSGSRV01         [+] sern.local\moeka:<REDACTED> (Pwn3d!)
+WINRM                    10.1.6.3        5985   MSGSRV01         [+] Executed command (shell type: powershell)
+WINRM                    10.1.6.3        5985   MSGSRV01         Remaining files:
+WINRM                    10.1.6.3        5985   MSGSRV01         Processes:

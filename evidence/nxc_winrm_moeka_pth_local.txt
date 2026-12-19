@@ -1,0 +1,2 @@
+WINRM                    10.1.6.3        5985   MSGSRV01         [*] Windows Server 2022 Build 20348 (name:MSGSRV01) (domain:sern.local) 
+WINRM                    10.1.6.3        5985   MSGSRV01         [-] MSGSRV01\moeka:<REDACTED_NT_HASH>

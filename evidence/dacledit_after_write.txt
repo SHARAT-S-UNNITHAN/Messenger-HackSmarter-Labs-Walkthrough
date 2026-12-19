@@ -1,0 +1,24 @@
+Impacket v0.13.1 - Copyright Fortra, LLC and its affiliated companies 
+
+[*] Parsing DACL
+[*] Printing parsed DACL
+[*] Filtering results for SID (S-1-5-21-2387301235-874641830-263055908-1108)
+[*]   ACE[2] info                
+[*]     ACE Type                  : ACCESS_ALLOWED_OBJECT_ACE
+[*]     ACE flags                 : None
+[*]     Access mask               : ControlAccess (0x100)
+[*]     Flags                     : ACE_OBJECT_TYPE_PRESENT
+[*]     Object type (GUID)        : DS-Replication-Get-Changes (1131f6aa-9c07-11d1-f79f-00c04fc2dcd2)
+[*]     Trustee (SID)             : braun (S-1-5-21-2387301235-874641830-263055908-1108)
+[*]   ACE[5] info                
+[*]     ACE Type                  : ACCESS_ALLOWED_OBJECT_ACE
+[*]     ACE flags                 : None
+[*]     Access mask               : ControlAccess (0x100)
+[*]     Flags                     : ACE_OBJECT_TYPE_PRESENT
+[*]     Object type (GUID)        : DS-Replication-Get-Changes-All (1131f6ad-9c07-11d1-f79f-00c04fc2dcd2)
+[*]     Trustee (SID)             : braun (S-1-5-21-2387301235-874641830-263055908-1108)
+[*]   ACE[34] info                
+[*]     ACE Type                  : ACCESS_ALLOWED_ACE
+[*]     ACE flags                 : None
+[*]     Access mask               : WriteDACL, ReadControl, WriteProperties, ReadProperties, Self, ListChildObjects, CreateChild (0x6003d)
+[*]     Trustee (SID)             : braun (S-1-5-21-2387301235-874641830-263055908-1108)

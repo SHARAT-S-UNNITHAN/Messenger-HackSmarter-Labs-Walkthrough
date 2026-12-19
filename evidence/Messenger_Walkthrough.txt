@@ -1,0 +1,83 @@
+Messenger (HackSmarter Labs) Walkthrough — Summary & Findings
+==========================================================
+
+VPN & Access
+------------
+- VPN tun0 = 10.200.146.165/16
+- Target hosts: DC01 (10.1.166.161), FILESRV01 (10.1.31.172), MSGSRV01 (10.1.6.3)
+- Domain: sern.local
+
+Starting Credentials
+--------------------
+- kyoma : FutureGadget17  (valid SMB on all 3 hosts)
+
+Enumeration & Foothold
+----------------------
+- nxc smb kyoma confirmed access to all 3 hosts
+- BloodHound collected: 9 users, 53 groups including svc_backup, nae, moeka, braun, Administrator
+- Kerberoast svc_backup → password ibm.2000 (rockyou, hashcat)
+
+Credential Chain
+----------------
+1. svc_backup:ibm.2000 → added to FILE MANAGEMENT group via LDAP → DEV/HR shares READ/WRITE
+2. DEV share → ipython_notebook_config.py → ChipmunKid314 → nae valid SMB/WINRM on FILESRV01
+3. nae WinRM "Pwn3d!" → used to explore MSGSRV01
+4. Moeka local SAM dump (via secretsdump) → NT hash → PTH WinRM/SMB on MSGSRV01 "Pwn3d!"
+5. Moeka Desktop → reminders.xls → SoTextMeMaybe2026! (computer+chat credentials)
+6. Helpdesk Chat Room (via Output Messenger web UI, moeka creds) → Braun: ILov3CRTBr4unTube!
+7. braun:ILov3CRTBr4unTube! → SMB valid DC01/FILESRV01/MSGSRV01, LDAP valid DC01
+8. DCSync via impacket-dacledit → dumped krbtgt, Administrator, kyoma, nae, moeka, braun, svc_backup NTLM hashes
+9. PTH with Administrator NTLM hash → WinRM on DC01 "Pwn3d!"
+10. DC01 Desktop → root.txt → cc49b632f5deb30dca58eac332f73dc2
+
+Root Flag
+---------
+- cc49b632f5deb30dca58eac332f73dc2 (read from C:\Users\Administrator\Desktop\root.txt via DC01 WinRM)
+- Source: DC01 Administrator via Pass-the-Hash
+
+Evidence Artifacts
+------------------
+- reminders_xls_extracted.txt: Excel sheet with moeka:SoTextMeMaybe2026!:computer and chat, roundertexter:Password123!Oops:gaming account
+- output_messenger_helpdesk_chat.txt: Output Messenger web UI Helpdesk chat with Braun creds
+- output_messenger_helpdesk_chat.png: Screenshot of authenticated Helpdesk chat
+- nxc_winrm_moeka_pth_domain.txt: Moeka PTH WinRM success on MSGSRV01
+- nxc_winrm_moeka_pth_local.txt: Moeka local-auth failure
+- kerberoast_svc_backup.hash / kerberoast_cracked.txt / kerberoast_svc_backup_redacted.txt / kerberoast_cracked_redacted.txt
+- dcsync_redacted.txt: DCSync admin hashes (Administrator, krbtgt, kyoma, nae, moeka, braun, svc_backup, DC01$, FILESRV01$, MSGSRV01$)
+- sam_secretsdump_redacted.txt: Redacted SAM local hashes (moeka:1000)
+- bloodhound/20261219210538_bloodhound.zip + extracted JSON
+- dacledit_*.txt: DACL modification / backup / restore / DCSync evidence
+- group_membership_final_verify.txt: FILE MANAGEMENT group cleaned (svc_backup removed)
+- remove_from_file_management.txt: LDAP delete of svc_backup from FILE MANAGEMENT
+- root_flag_proof.txt: WinRM whoami + root.txt content proof
+- admin_dc_enum.txt: DC01 enumeration as Administrator
+- moeka_enum.txt / moeka_enum2.txt: MSGSRV01 process/port/desktop exploration
+
+Cleanup Performed
+-----------------
+- Removed svc_backup from FILE MANAGEMENT group (LDAP delete)
+- Deleted C:\Users\svc_backup\SAM.save and SYSTEM.save from FILESRV01 C$ share
+- Verified FILE MANAGEMENT group now empty
+- DACL on DC01 restored to original state via dacledit restore
+- DCSync ACL (braun WriteDacl) preserved for cleanup documentation only
+- No chisel.exe or payloads remaining on MSGSRV01
+- No active tunnels; all nxc/nmap/http processes killed
+
+Intended Public Repo Structure
+------------------------------
+Messenger-HackSmarter-Labs-Walkthrough/
+├── Guide.md              ← detailed step-by-step teaching guide
+├── Messenger_Walkthrough.txt ← plain-text engagement notes + evidence index
+├── answers.txt           ← question → answer mapping
+├── README.md            ← attractive overview + embedded screenshots
+├── assets/              ← animated hero GIF + screenshots
+│   └── messenger-hero.gif
+│   └── 01-recon.png, 02-kerberoast.png, 03-ldap-mod.png, 04-dacledit.png, 05-dcsync.png, 06-reminders.png, 07-root-flag.png
+├── evidence/            ← redacted public evidence copies
+│   └── (redacted versions of all above, raw in Messenger-private)
+
+Key format for answers.txt:
+Q: What is the root flag?
+A: cc49b632f5deb30dca58eac332f73dc2 (from C:\Users\Administrator\Desktop\root.txt on DC01 via PTH)
+
+All private material (raw hashes, SAM/SYSTEM saves, private SSH keys, raw cred dumps) stays in Messenger-private/ and is excluded from the public repo via .gitignore.

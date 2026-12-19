@@ -1,0 +1,13 @@
+directory_create_or_exist: mkdir failed on directory /run/samba: Permission denied
+directory_create_or_exist: mkdir failed on directory /run/samba: Permission denied
+directory_create_or_exist: mkdir failed on directory /run/samba: Permission denied
+  .                                   D        0  Sat Dec 19 21:08:09 2026
+  ..                                DHS        0  Sat Dec 19 21:08:03 2026
+  eigenstates.ipynb                   A   196415  Thu Oct  8 20:37:43 2026
+  heat_equation_2d.ipynb              A   350597  Thu Oct  8 20:38:24 2026
+  ipython_notebook_config.py          A      834  Thu Oct  8 20:49:13 2026
+  Modeling and Simulation in Python.pdf      A  1614299  Thu Oct  8 20:56:50 2026
+  Rossler_attractor.ipynb             A  1048474  Thu Oct  8 20:53:05 2026
+  schrodinger_equation.ipynb          A   479697  Thu Oct  8 20:36:22 2026
+
+		9534719 blocks of size 4096. 4659160 blocks available

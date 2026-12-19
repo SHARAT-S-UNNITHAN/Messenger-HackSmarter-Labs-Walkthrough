@@ -1,0 +1,12 @@
+LDAP                     10.1.166.161    389    DC01             [*] Windows Server 2022 Build 20348 (name:DC01) (domain:sern.local) (signing:None) (channel binding:No TLS cert) 
+LDAP                     10.1.166.161    389    DC01             [+] sern.local\kyoma:FutureGadget17 
+LDAP                     10.1.166.161    389    DC01             [*] Enumerated 8 domain users: sern.local
+LDAP                     10.1.166.161    389    DC01             -Username-                    -Last PW Set-       -BadPW-  -Description-                                               
+LDAP                     10.1.166.161    389    DC01             Administrator                 2026-10-06 23:57:48 0        Built-in account for administering the computer/domain      
+LDAP                     10.1.166.161    389    DC01             Guest                         <never>             0        Built-in account for guest access to the computer/domain    
+LDAP                     10.1.166.161    389    DC01             krbtgt                        2026-10-06 23:49:48 0        Key Distribution Center Service Account                     
+LDAP                     10.1.166.161    389    DC01             kyoma                         2026-10-07 19:48:14 0                                                                    
+LDAP                     10.1.166.161    389    DC01             nae                           2026-10-07 19:48:48 0                                                                    
+LDAP                     10.1.166.161    389    DC01             moeka                         2026-10-07 19:49:29 0                                                                    
+LDAP                     10.1.166.161    389    DC01             braun                         2026-10-07 19:51:37 0                                                                    
+LDAP                     10.1.166.161    389    DC01             svc_backup                    2026-10-07 20:00:57 0                                                                    

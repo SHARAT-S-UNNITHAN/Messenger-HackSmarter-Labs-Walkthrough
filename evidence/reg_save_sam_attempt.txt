@@ -1,0 +1,4 @@
+Impacket v0.13.1 - Copyright Fortra, LLC and its affiliated companies 
+
+[!] Cannot check RemoteRegistry status. Triggering start trough named pipe...
+[-] Couldn't save HKLM\SAM: RRP SessionError: code: 0x3 - ERROR_PATH_NOT_FOUND - The system cannot find the path specified.

@@ -1,0 +1,10 @@
+SMB                      10.1.31.172     445    FILESRV01        [*] Windows Server 2022 Build 20348 x64 (name:FILESRV01) (domain:sern.local) (signing:True) (SMBv1:None)
+SMB                      10.1.31.172     445    FILESRV01        [+] sern.local\svc_backup:ibm.2000 
+SMB                      10.1.31.172     445    FILESRV01        [*] Enumerated shares
+SMB                      10.1.31.172     445    FILESRV01        Share           Permissions     Remark
+SMB                      10.1.31.172     445    FILESRV01        -----           -----------     ------
+SMB                      10.1.31.172     445    FILESRV01        ADMIN$          READ            Remote Admin
+SMB                      10.1.31.172     445    FILESRV01        C$              READ,WRITE      Default share
+SMB                      10.1.31.172     445    FILESRV01        DEV             READ,WRITE      
+SMB                      10.1.31.172     445    FILESRV01        HR              READ,WRITE      
+SMB                      10.1.31.172     445    FILESRV01        IPC$            READ            Remote IPC

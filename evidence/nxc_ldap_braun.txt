@@ -1,0 +1,2 @@
+LDAP                     10.1.166.161    389    DC01             [*] Windows Server 2022 Build 20348 (name:DC01) (domain:sern.local) (signing:None) (channel binding:No TLS cert) 
+LDAP                     10.1.166.161    389    DC01             [+] sern.local\braun:ILov3CRTBr4unTube! 

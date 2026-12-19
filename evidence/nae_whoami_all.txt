@@ -1,0 +1,43 @@
+WINRM                    10.1.31.172     5985   FILESRV01        [*] Windows Server 2022 Build 20348 (name:FILESRV01) (domain:sern.local) 
+WINRM                    10.1.31.172     5985   FILESRV01        [+] sern.local\nae:ChipmunKid314 (Pwn3d!)
+WINRM                    10.1.31.172     5985   FILESRV01        [-] Execute command failed, current user: 'sern.local\nae' has no 'Invoke' rights to execute command (shell type: cmd)
+WINRM                    10.1.31.172     5985   FILESRV01        [+] Executed command (shell type: powershell)
+WINRM                    10.1.31.172     5985   FILESRV01        
+WINRM                    10.1.31.172     5985   FILESRV01        USER INFORMATION
+WINRM                    10.1.31.172     5985   FILESRV01        ----------------
+WINRM                    10.1.31.172     5985   FILESRV01        
+WINRM                    10.1.31.172     5985   FILESRV01        User Name SID
+WINRM                    10.1.31.172     5985   FILESRV01        ========= ============================================
+WINRM                    10.1.31.172     5985   FILESRV01        sern\nae  S-1-5-21-2387301235-874641830-263055908-1104
+WINRM                    10.1.31.172     5985   FILESRV01        
+WINRM                    10.1.31.172     5985   FILESRV01        
+WINRM                    10.1.31.172     5985   FILESRV01        GROUP INFORMATION
+WINRM                    10.1.31.172     5985   FILESRV01        -----------------
+WINRM                    10.1.31.172     5985   FILESRV01        
+WINRM                    10.1.31.172     5985   FILESRV01        Group Name                             Type             SID          Attributes
+WINRM                    10.1.31.172     5985   FILESRV01        ====================================== ================ ============ ==================================================
+WINRM                    10.1.31.172     5985   FILESRV01        Everyone                               Well-known group S-1-1-0      Mandatory group, Enabled by default, Enabled group
+WINRM                    10.1.31.172     5985   FILESRV01        BUILTIN\Remote Management Users        Alias            S-1-5-32-580 Mandatory group, Enabled by default, Enabled group
+WINRM                    10.1.31.172     5985   FILESRV01        BUILTIN\Users                          Alias            S-1-5-32-545 Mandatory group, Enabled by default, Enabled group
+WINRM                    10.1.31.172     5985   FILESRV01        NT AUTHORITY\NETWORK                   Well-known group S-1-5-2      Mandatory group, Enabled by default, Enabled group
+WINRM                    10.1.31.172     5985   FILESRV01        NT AUTHORITY\Authenticated Users       Well-known group S-1-5-11     Mandatory group, Enabled by default, Enabled group
+WINRM                    10.1.31.172     5985   FILESRV01        NT AUTHORITY\This Organization         Well-known group S-1-5-15     Mandatory group, Enabled by default, Enabled group
+WINRM                    10.1.31.172     5985   FILESRV01        NT AUTHORITY\NTLM Authentication       Well-known group S-1-5-64-10  Mandatory group, Enabled by default, Enabled group
+WINRM                    10.1.31.172     5985   FILESRV01        Mandatory Label\Medium Mandatory Level Label            S-1-16-8192
+WINRM                    10.1.31.172     5985   FILESRV01        
+WINRM                    10.1.31.172     5985   FILESRV01        
+WINRM                    10.1.31.172     5985   FILESRV01        PRIVILEGES INFORMATION
+WINRM                    10.1.31.172     5985   FILESRV01        ----------------------
+WINRM                    10.1.31.172     5985   FILESRV01        
+WINRM                    10.1.31.172     5985   FILESRV01        Privilege Name                Description                    State
+WINRM                    10.1.31.172     5985   FILESRV01        ============================= ============================== =======
+WINRM                    10.1.31.172     5985   FILESRV01        SeChangeNotifyPrivilege       Bypass traverse checking       Enabled
+WINRM                    10.1.31.172     5985   FILESRV01        SeIncreaseWorkingSetPrivilege Increase a process working set Enabled
+WINRM                    10.1.31.172     5985   FILESRV01        
+WINRM                    10.1.31.172     5985   FILESRV01        
+WINRM                    10.1.31.172     5985   FILESRV01        USER CLAIMS INFORMATION
+WINRM                    10.1.31.172     5985   FILESRV01        -----------------------
+WINRM                    10.1.31.172     5985   FILESRV01        
+WINRM                    10.1.31.172     5985   FILESRV01        User claims unknown.
+WINRM                    10.1.31.172     5985   FILESRV01        
+WINRM                    10.1.31.172     5985   FILESRV01        Kerberos support for Dynamic Access Control on this device has been disabled.

@@ -1,0 +1,11 @@
+Output Messenger Web (http://127.0.0.1:14123/ -> /ombro/index.html)
+Login: moeka : SoTextMeMaybe2026!  (from reminders.xls on MSGSRV01)
+
+Chat Room: Helpdesk
+Messages:
+- FB (Oct 09, 9:20 PM): "Join a device to a domain" (server manager / control panel instructions)
+- FB (Oct 09, 9:21 PM): "Use the following when asked for credentials to join the new lab computers to the domain:"
+- FB (Oct 09, 9:21 PM): "Braun"
+- FB (Oct 09, 9:22 PM): "Password: ILov3CRTBr4unTube!"
+
+Recovered domain credential: SERN\braun : ILov3CRTBr4unTube!
