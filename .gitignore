@@ -11,8 +11,12 @@ dacledit-*.bak
 SAM.save
 SYSTEM.save
 
-# Password/credential files
-*.txt containing *:*, *hash*, *NT*, *LM*
+# Private keys
+id_rsa
+id_ed25519
+*.pem
+*.ppk
+*.key
 
 # Browser cookies and sessions
 cookies.txt

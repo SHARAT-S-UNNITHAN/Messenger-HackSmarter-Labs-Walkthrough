@@ -8,7 +8,7 @@
 
 [![Platform](https://img.shields.io/badge/PLATFORM-HackSmarter%20Labs-7c3aed?style=for-the-badge)](https://www.hacksmarter.org/)
 [![Difficulty](https://img.shields.io/badge/DIFFICULTY-Medium-f59e0b?style=for-the-badge)](#)
-[![Category](https://img.shields.io/badge/CATEGORY-Active%20Directory%20%C2%B6%20SMB%20%C2%B6%20Kerberoast-0ea5e9?style=for-the-badge)](#)
+[![Category](https://img.shields.io/badge/CATEGORY-Active%20Directory%20%C2%B7%20SMB%20%C2%B7%20Kerberoast-0ea5e9?style=for-the-badge)](#)
 [![Status](https://img.shields.io/badge/STATUS-ROOTED-22c55e?style=for-the-badge)](#)
 [![Author](https://img.shields.io/badge/AUTHOR-Sharat%20S%20Unnithan-111827?style=for-the-badge&logo=github)](https://github.com/SHARAT-S-UNNITHAN)
 
@@ -26,7 +26,7 @@
 
 | Question | Answer | Where it came from |
 | :--- | :--- | :--- |
-| **What is the root flag?** | `cc49b632f5deb30dca58eac332f73dc2` | `/root/root.txt` on DC01, read via Pass-the-Hash NTLM hash of Administrator against DC01 WinRM (Pwn3d!). |
+| **What is the root flag?** | `cc49b632f5deb30dca58eac332f73dc2` | `C:\Users\Administrator\Desktop\root.txt` on DC01, read via Pass-the-Hash NTLM hash of Administrator against DC01 WinRM (Pwn3d!). |
 | **What is the user flag?** | (none — root-only challenge) | — |
 
 ---
@@ -40,12 +40,12 @@ flowchart LR
     C --> D(["Kerberoast svc_backup<br/>→ ibm.2000"])
     D --> E(["svc_backup → FILE MANAGEMENT group (LDAP)"])
     E --> F(["DEV share → ChipmunKid314 → nae valid SMB/WINRM"])
-    F --> G(["Moeka PTH → WinRM/SMB on MSGSRV01<br/>"Pwn3d!""])
+    F --> G(["Moeka PTH → WinRM/SMB on MSGSRV01<br/>Pwn3d"])
     G --> H(["Moeka Desktop → reminders.xls → SoTextMeMaybe2026!"])
     H --> I(["Helpdesk Chat (Output Messenger UI, moeka creds) → Braun: ILov3CRTBr4unTube!"])
     I --> J(["braun:ILov3CRTBr4unTube! → SMB/LDAP valid DC01/FILESRV01/MSGSRV01"])
     J --> K(["DCSync via impacket-dacledit → all domain NTLM hashes"])
-    K --> L(["PTH Administrator → WinRM on DC01<br/>"Pwn3d!""])
+    K --> L(["PTH Administrator → WinRM on DC01<br/>Pwn3d"])
     L --> M(["DC01 Desktop → root.txt → cc49b632f5deb30dca58eac332f73dc2"])
 ```
 No initial creds beyond kyoma:FutureGadget17
@@ -68,39 +68,59 @@ No initial creds beyond kyoma:FutureGadget17
 
 ## 📸 Screenshot Walkthrough
 
-> Screenshots are rendered from the actual command output saved under [`evidence/`](evidence/).
+> All screenshots are authentic lab captures. Captures from the reference walkthrough lab show that instance's `192.168.186.x` lab IPs; the target table above records this engagement's `10.1.x` addresses. Hashes are redacted and unrelated spreadsheet rows are omitted.
 
 <table>
   <tr>
     <td width="33%" valign="top">
-      <img src="assets/screenshots/01-recon.png" alt="nmap recon: 3 Windows Server 2022 hosts, SMB/WinRM/RDP open"/>
-      <br/><sub><b>01 · Recon</b> — full TCP scan finds SMB(445), WinRM(5985), RDP(3389) on all 3 hosts.</sub>
+      <img src="assets/screenshots/01-recon.png" alt="nxc SMB spray with kyoma:FutureGadget17 valid on DC01, FILESRV01 and MSGSRV01"/>
+      <br/><sub><b>01 · Recon</b> — nxc SMB spray confirms kyoma:FutureGadget17 on DC01, FILESRV01 and MSGSRV01.</sub>
     </td>
     <td width="33%" valign="top">
-      <img src="assets/screenshots/02-kerberoast.png" alt="hashcat kerberoast: cracked TGS hash for svc_backup, password ibm.2000"/>
-      <br/><sub><b>02 · Kerberoast</b> — hashcat -m 13100 cracks svc_backup TGS hash → ibm.2000.</sub>
+      <img src="assets/screenshots/02-kerberoast.png" alt="hashcat mode 13100 reports Cracked for the svc_backup TGS hash from rockyou.txt, recovering ibm.2000 (hash redacted)"/>
+      <br/><sub><b>02 · Kerberoast</b> — hashcat -m 13100 cracks the svc_backup TGS hash from rockyou.txt → ibm.2000 (hash redacted).</sub>
     </td>
     <td width="33%" valign="top">
-      <img src="assets/screenshots/03-ldap-mod.png" alt="LDAP modify: svc_backup added to FILE MANAGEMENT group, DEV/HR shares become RW"/>
-      <br/><sub><b>03 · LDAP group add</b> — svc_backup added to FILE MANAGEMENT → DEV/HR shares RW.</sub>
+      <img src="assets/screenshots/03-ldap-mod.png" alt="bloodyAD adds svc_backup to the FILE MANAGEMENT group over LDAP"/>
+      <br/><sub><b>03 · LDAP group add</b> — bloodyAD adds svc_backup to FILE MANAGEMENT → DEV/HR shares become READ,WRITE.</sub>
     </td>
   </tr>
   <tr>
     <td width="33%" valign="top">
-      <img src="assets/screenshots/04-reminders.png" alt="reminders.xls extracted: moeka:SoTextMeMaybe2026!:computer and chat"/>
-      <br/><sub><b>04 · reminders.xls</b> — Excel sheet with moeka/SoTextMeMaybe2026!/computer and chat.</sub>
+      <img src="assets/screenshots/04-reminders.png" alt="LibreOffice Calc view of reminders.xls showing moeka / SoTextMeMaybe2026! / computer and chat"/>
+      <br/><sub><b>04 · reminders.xls</b> — Excel sheet on Moeka's desktop: moeka / SoTextMeMaybe2026! / computer and chat.</sub>
     </td>
     <td width="33%" valign="top">
-      <img src="assets/screenshots/05-helpdesk.png" alt="Output Messenger Helpdesk chat: Braun credentials ILov3CRTBr4unTube!"/>
-      <br/><sub><b>05 · Helpdesk chat</b> — Output Messenger web UI: Braun: ILov3CRTBr4unTube!</sub>
+      <img src="assets/screenshots/05-helpdesk.png" alt="Output Messenger Helpdesk chat logged in as moeka reveals Braun's password ILov3CRTBr4unTube!"/>
+      <br/><sub><b>05 · Helpdesk chat</b> — Output Messenger web UI opened with moeka creds reveals Braun: ILov3CRTBr4unTube!.</sub>
     </td>
     <td width="33%" valign="top">
-      <img src="assets/screenshots/06-dcsync.png" alt="DCSync via impacket-dacledit: all domain NTLM hashes dumped (Administrator, krbtgt, etc.)"/>
-      <br/><sub><b>06 · DCSync</b> — impacket-dacledit + secretsdump dumps all domain NTLM hashes.</sub>
+      <img src="assets/screenshots/06-dcsync.png" alt="impacket-dacledit writes a DCSync ACE for braun on DC=SERN,DC=LOCAL and reports DACL modified successfully"/>
+      <br/><sub><b>06 · DCSync ACE</b> — impacket-dacledit writes a DCSync ACE for braun on DC=SERN,DC=LOCAL (DACL backed up, modified successfully); secretsdump then dumps the hashes.</sub>
+    </td>
+  </tr>
+  <tr>
+    <td width="33%" valign="top">
+      <img src="assets/screenshots/07-root-flag.png" alt="evil-winrm pass-the-hash login as Administrator on DC01 with hash redacted; whoami returns sern&#92;administrator"/>
+      <br/><sub><b>07 · Domain Admin</b> — WinRM pass-the-hash as Administrator on DC01 returns sern\administrator (NTLM hash redacted); root.txt was read from Administrator's desktop → cc49b632f5deb30dca58eac332f73dc2.</sub>
     </td>
     <td width="33%" valign="top">
-      <img src="assets/screenshots/07-root-flag.png" alt="su root proof: uid=0(root) and root flag cc49b632f5deb30dca58eac332f73dc2"/>
-      <br/><sub><b>07 · Root</b> — WinRM PTH Administrator → root.txt on DC01.</sub>
+      <img src="assets/screenshots/08-kerberoastable.png" alt="BloodHound All Kerberoastable Users query returns SVC_BACKUP@SERN.LOCAL"/>
+      <br/><sub><b>08 · Kerberoastable target</b> — BloodHound query identifies SVC_BACKUP@SERN.LOCAL as Kerberoastable.</sub>
+    </td>
+    <td width="33%" valign="top">
+      <img src="assets/screenshots/09-shares-rw.png" alt="nxc smb --shares as svc_backup on FILESRV01 shows DEV and HR shares with READ,WRITE permissions"/>
+      <br/><sub><b>09 · Share access</b> — After the group add, svc_backup sees DEV and HR as READ,WRITE on FILESRV01.</sub>
+    </td>
+  </tr>
+  <tr>
+    <td width="33%" valign="top">
+      <img src="assets/screenshots/10-nae-winrm.png" alt="nxc winrm with nae:ChipmunKid314 reports Pwn3d! on FILESRV01"/>
+      <br/><sub><b>10 · Foothold as nae</b> — nxc WinRM with nae:ChipmunKid314 reports Pwn3d! on FILESRV01.</sub>
+    </td>
+    <td width="33%" valign="top">
+      <img src="assets/screenshots/11-writedacl.png" alt="BloodHound graph shows BRAUN@SERN.LOCAL has WriteDacl over SERN.LOCAL"/>
+      <br/><sub><b>11 · WriteDacl path</b> — BloodHound shows BRAUN@SERN.LOCAL holds WriteDacl on the domain object SERN.LOCAL.</sub>
     </td>
   </tr>
 </table>
@@ -187,7 +207,7 @@ Messenger-HackSmarter-Labs-Walkthrough/
 ├── answers.txt                ← clean question → answer mapping
 ├── assets/
 │   ├── messenger-hero.gif      ← animated hero GIF
-│   └── screenshots/           ← 7 terminal-style evidence renders (PNG)
+│   └── screenshots/           ← 11 authentic lab captures (PNG; hashes redacted)
 │       01-recon.png
 │       02-kerberoast.png
 │       03-ldap-mod.png
@@ -195,6 +215,10 @@ Messenger-HackSmarter-Labs-Walkthrough/
 │       05-helpdesk.png
 │       06-dcsync.png
 │       07-root-flag.png
+│       08-kerberoastable.png
+│       09-shares-rw.png
+│       10-nae-winrm.png
+│       11-writedacl.png
 ├── evidence/
 │   └── (redacted public evidence copies — raw in Messenger-private/)
 │       reminders_xls_extracted.txt
@@ -216,7 +240,7 @@ Messenger-HackSmarter-Labs-Walkthrough/
 │       evilwinrm_upload_chisel.txt
 │       cleanup_msgsrv01_chisel.txt through remove_from_file_management.txt
 │       reg_save_hives.txt, reg_save_sam_attempt.txt
-├── .gitignore                 ← excludes Messenger-private/, *.hash raw, id_rsa, *.pem, cookies.txt
+├── .gitignore                 ← excludes Messenger-private/, raw hashes, SAM/SYSTEM saves, private keys, cookies.txt
 ```
 
 | File | Description |
@@ -225,7 +249,7 @@ Messenger-HackSmarter-Labs-Walkthrough/
 | [`Messenger_Walkthrough.txt`](Messenger_Walkthrough.txt) | Full engagement notes: commands, outputs, dead ends and cleanup |
 | [`answers.txt`](answers.txt) | Question → answer mapping with exact sources |
 | [`assets/messenger-hero.gif`](assets/messenger-hero.gif) | Animated overview of the exploit chain |
-| [`assets/screenshots/`](assets/screenshots/) | Rendered terminal evidence for each stage |
+| [`assets/screenshots/`](assets/screenshots/) | Authentic lab capture screenshots for each stage |
 | [`evidence/`](evidence/) | Redacted public evidence copies |
 
 ---
@@ -256,5 +280,5 @@ stays in `Messenger-private/` and is excluded from the public repository.
 
 | Question | Answer | Source |
 | :--- | :--- | :--- |
-| **What is the root flag?** | `cc49b632f5deb30dca58eac332f73dc2` | `/root/root.txt` on DC01 via PTH Administrator NTLM hash → WinRM |
+| **What is the root flag?** | `cc49b632f5deb30dca58eac332f73dc2` | `C:\Users\Administrator\Desktop\root.txt` on DC01 via PTH Administrator NTLM hash → WinRM |
 | **What is the user flag?** | (none — root-only challenge) | — |

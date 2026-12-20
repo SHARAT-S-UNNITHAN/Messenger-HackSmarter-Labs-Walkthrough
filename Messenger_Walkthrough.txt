@@ -37,7 +37,7 @@ Root Flag
 
 Evidence Artifacts
 ------------------
-- reminders_xls_extracted.txt: Excel sheet with moeka:SoTextMeMaybe2026!:computer and chat, roundertexter:Password123!Oops:gaming account
+- reminders_xls_extracted.txt: Excel sheet with moeka:SoTextMeMaybe2026!:computer and chat (unrelated row omitted)
 - output_messenger_helpdesk_chat.txt: Output Messenger web UI Helpdesk chat with Braun creds
 - output_messenger_helpdesk_chat.png: Screenshot of authenticated Helpdesk chat
 - nxc_winrm_moeka_pth_domain.txt: Moeka PTH WinRM success on MSGSRV01
@@ -59,7 +59,7 @@ Cleanup Performed
 - Deleted C:\Users\svc_backup\SAM.save and SYSTEM.save from FILESRV01 C$ share
 - Verified FILE MANAGEMENT group now empty
 - DACL on DC01 restored to original state via dacledit restore
-- DCSync ACL (braun WriteDacl) preserved for cleanup documentation only
+- DCSync ACE added for braun removed; DACL verified
 - No chisel.exe or payloads remaining on MSGSRV01
 - No active tunnels; all nxc/nmap/http processes killed
 
@@ -70,9 +70,9 @@ Messenger-HackSmarter-Labs-Walkthrough/
 ├── Messenger_Walkthrough.txt ← plain-text engagement notes + evidence index
 ├── answers.txt           ← question → answer mapping
 ├── README.md            ← attractive overview + embedded screenshots
-├── assets/              ← animated hero GIF + screenshots
+├── assets/              ← animated hero GIF + authentic screenshots
 │   └── messenger-hero.gif
-│   └── 01-recon.png, 02-kerberoast.png, 03-ldap-mod.png, 04-dacledit.png, 05-dcsync.png, 06-reminders.png, 07-root-flag.png
+│   └── screenshots/: 01-recon.png, 02-kerberoast.png, 03-ldap-mod.png, 04-reminders.png, 05-helpdesk.png, 06-dcsync.png, 07-root-flag.png, 08-kerberoastable.png, 09-shares-rw.png, 10-nae-winrm.png, 11-writedacl.png
 ├── evidence/            ← redacted public evidence copies
 │   └── (redacted versions of all above, raw in Messenger-private)
 

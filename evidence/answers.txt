@@ -1,9 +1,0 @@
-Messenger (HackSmarter Labs) — Answers
-=====================================
-
-Q: What is the root flag?
-A: cc49b632f5deb30dca58eac332f73dc2
-Source: /root/root.txt on DC01, read via Pass-the-Hash NTLM hash of Administrator against DC01 WinRM (Pwn3d!).
-
-Q: What is the user flag?
-A: (none listed — this is a root-only challenge; the only flag recovered is the root flag on DC01)

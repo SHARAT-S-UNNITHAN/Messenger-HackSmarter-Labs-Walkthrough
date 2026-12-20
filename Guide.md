@@ -7,7 +7,7 @@ authorized instance of the lab.
 
 - **Target:** DC01 (10.1.166.161), FILESRV01 (10.1.31.172), MSGSRV01 (10.1.6.3)
 - **Domain:** sern.local
-- **Attacker:** 10.200.146.160 (tun0 VPN)
+- **Attacker:** 10.200.146.165 (tun0 VPN)
 - **Date:** 2026-12-19 UTC
 - **Platform:** Windows Server 2022 (all 3 hosts)
 - **Author:** Sharat S Unnithan
@@ -317,7 +317,7 @@ EOF
 ```
 Sheet: Sheet1
 Row 1: moeka          | SoTextMeMaybe2026! | computer and chat
-Row 2: roundertexter  | Password123!Oops  | gaming account
+(one unrelated row omitted from public docs)
 ```
 
 ---
@@ -514,14 +514,18 @@ Messenger-HackSmarter-Labs-Walkthrough/
 ├── README.md                 ← attractive overview + embedded screenshots
 ├── assets/
 │   ├── messenger-hero.gif     ← animated hero GIF
-│   └── screenshots/           ← 7 terminal-style evidence renders (PNG)
+│   └── screenshots/           ← 11 authentic lab captures (PNG; hashes redacted)
 │       01-recon.png
 │       02-kerberoast.png
 │       03-ldap-mod.png
-│       04-dacledit.png
-│       05-dcsync.png
-│       06-reminders.png
+│       04-reminders.png
+│       05-helpdesk.png
+│       06-dcsync.png
 │       07-root-flag.png
+│       08-kerberoastable.png
+│       09-shares-rw.png
+│       10-nae-winrm.png
+│       11-writedacl.png
 ├── evidence/
 │   └── (redacted public evidence copies — raw in Messenger-private/)
 │       reminders_xls_extracted.txt
@@ -553,7 +557,7 @@ Messenger-HackSmarter-Labs-Walkthrough/
 | [`Guide.md`](Guide.md) | Step-by-step teaching guide for every phase |
 | [`answers.txt`](answers.txt) | Question → answer mapping with exact sources |
 | [`assets/messenger-hero.gif`](assets/messenger-hero.gif) | Animated overview of the exploit chain |
-| [`assets/screenshots/`](assets/screenshots/) | Rendered terminal evidence for each stage |
+| [`assets/screenshots/`](assets/screenshots/) | Authentic lab capture screenshots for each stage |
 | [`evidence/`](evidence/) | Redacted public evidence copies |
 
 ---
@@ -571,5 +575,5 @@ stays in `Messenger-private/` and is excluded from the public repository.
 
 | Question | Answer | Source |
 | :--- | :--- | :--- |
-| **What is the root flag?** | `cc49b632f5deb30dca58eac332f73dc2` | `/root/root.txt` on DC01 via PTH Administrator NTLM hash → WinRM |
+| **What is the root flag?** | `cc49b632f5deb30dca58eac332f73dc2` | `C:\Users\Administrator\Desktop\root.txt` on DC01 via PTH Administrator NTLM hash → WinRM |
 | **What is the user flag?** | (none — root-only challenge) | — |
