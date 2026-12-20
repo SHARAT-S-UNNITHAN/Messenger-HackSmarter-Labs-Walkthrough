@@ -48,6 +48,8 @@ flowchart LR
     K --> L(["PTH Administrator → WinRM on DC01<br/>Pwn3d"])
     L --> M(["DC01 Desktop → root.txt → cc49b632f5deb30dca58eac332f73dc2"])
 ```
+
+```text
 No initial creds beyond kyoma:FutureGadget17
   ──▶ nxc smb kyoma valid on DC01/FILESRV01/MSGSRV01
   ──▶ BloodHound: 9 users, 53 groups, svc_backup SPN LegacyBackup/sern.local

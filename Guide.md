@@ -550,6 +550,7 @@ Messenger-HackSmarter-Labs-Walkthrough/
 │       reg_save_hives.txt, reg_save_sam_attempt.txt
 │       kerberoast_attempt1.txt, kerberoast_svc_backup.hash (redacted headers only)
 └── .gitignore                ← excludes Messenger-private/, *.hash raw, id_rsa, *.pem, cookies.txt
+```
 
 | File | Description |
 | :--- | :--- |
